@@ -243,11 +243,11 @@
 <rect y="380" width="1200" height="250" fill="url(#foot)"/>
 <g class="fadein" style="animation-delay:.2s"><text x="61" y="158" class="h1">NoFilterA1</text></g>
 <g class="fadein" style="animation-delay:.45s"><text x="64" y="196" class="sub">prompt frameworks · Linux tools · keyboard firmware</text></g>
-<g class="fadein" style="animation-delay:.9s"><rect x="64" y="232" width="520" height="118" rx="4" fill="#070D0D" fill-opacity=".66"/><rect x="64" y="232" width="3" height="118" fill="#E8A55F"/></g>
-<text x="90" y="268" class="mono typed" style="animation-delay:1.50s;--n:47"><tspan fill="#E8A55F">$</tspan> writing prompt frameworks and agent pipelines</text>
-<text x="90" y="296" class="mono typed" style="animation-delay:2.75s;--n:48"><tspan fill="#A9BCC9">›</tspan> Linux tools: OMEN, niri, Noctalia plugins, SSH</text>
-<text x="90" y="324" class="mono typed" style="animation-delay:4.00s;--n:29"><tspan fill="#A9BCC9">›</tspan> ZMK / QMK keyboard firmware</text>
-<g class="fadein" style="animation-delay:5.20s"><rect x="365.9" y="310" width="8" height="18" fill="#E8A55F" class="cursor"/></g>
+<g class="fadein" style="animation-delay:.9s"><rect x="64" y="232" width="560" height="118" rx="4" fill="#070D0D" fill-opacity=".66"/><rect x="64" y="232" width="3" height="118" fill="#E8A55F"/></g>
+<text x="90" y="268" class="mono typed" style="animation-delay:1.50s;--n:56"><tspan fill="#E8A55F">$</tspan> prompt frameworks and agent pipelines, local LLM tools</text>
+<text x="90" y="296" class="mono typed" style="animation-delay:2.75s;--n:53"><tspan fill="#A9BCC9">›</tspan> Linux: OMEN Hub, niri + Noctalia plugins, SSH tools</text>
+<text x="90" y="324" class="mono typed" style="animation-delay:4.00s;--n:46"><tspan fill="#A9BCC9">›</tspan> Corne firmware on ZMK, OBS key-press overlay</text>
+<g class="fadein" style="animation-delay:5.20s"><rect x="525.2" y="310" width="8" height="18" fill="#E8A55F" class="cursor"/></g>
 <g class="fadein" style="animation-delay:4.6s"><g transform="translate(64 388)"><rect width="178.3" height="34" rx="3" fill="#0A1111" fill-opacity=".66"/><text x="15" y="22" class="chip-t">SAI_instructions</text><rect x="129.5" y="9" width="1" height="16" fill="#fff" fill-opacity=".22"/><text x="136.5" y="22" class="chip-t" fill="#E8A55F" style="fill:#E8A55F">★ 16</text></g><g transform="translate(252.265625 388)"><rect width="128.6" height="34" rx="3" fill="#0A1111" fill-opacity=".66"/><text x="15" y="22" class="chip-t">omen-hub</text><rect x="88.3" y="9" width="1" height="16" fill="#fff" fill-opacity=".22"/><text x="95.3" y="22" class="chip-t" fill="#E8A55F" style="fill:#E8A55F">★ 9</text></g></g>
 <g class="fadein" style="animation-delay:4.85s"><g transform="translate(64.0 436)"><rect width="75.2" height="30" rx="3" fill="#9DB88B" fill-opacity=".2"/><rect width="3" height="30" fill="#9DB88B"/><text x="17" y="20.0" class="chip-t">Python</text></g>
 <g transform="translate(148.2 436)"><rect width="97.6" height="30" rx="3" fill="#D6C3A5" fill-opacity=".2"/><rect width="3" height="30" fill="#D6C3A5"/><text x="17" y="20.0" class="chip-t">JavaScript</text></g>
