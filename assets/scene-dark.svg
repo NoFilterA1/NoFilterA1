@@ -255,7 +255,7 @@
 <g transform="translate(325.8 436)"><rect width="64.6" height="30" rx="3" fill="#A9BCC9" fill-opacity=".2"/><rect width="3" height="30" fill="#A9BCC9"/><text x="17" y="20.0" class="chip-t">Linux</text></g>
 <g transform="translate(399.4 436)"><rect width="82.9" height="30" rx="3" fill="#E8A55F" fill-opacity=".2"/><rect width="3" height="30" fill="#E8A55F"/><text x="17" y="20.0" class="chip-t">LLM API</text></g></g>
 <g class="fadein" style="animation-delay:5.05s"><g transform="translate(64.0 476)"><rect width="104.0" height="30" rx="3" fill="#A9BCC9" fill-opacity=".2"/><rect width="3" height="30" fill="#A9BCC9"/><text x="17" y="20.0" class="chip-t">Multi-agent</text></g>
-<g transform="translate(177.0 476)"><rect width="75.6" height="30" rx="3" fill="#D6C3A5" fill-opacity=".2"/><rect width="3" height="30" fill="#D6C3A5"/><text x="17" y="20.0" class="chip-t">Ollama</text></g>
+<g transform="translate(177.0 476)"><rect width="75.6" height="30" rx="3" fill="#D6C3A5" fill-opacity=".2"/><rect width="3" height="30" fill="#D6C3A5"/><text x="17" y="20.0" class="chip-t">Rust</text></g>
 <g transform="translate(261.6 476)"><rect width="101.9" height="30" rx="3" fill="#9DB88B" fill-opacity=".2"/><rect width="3" height="30" fill="#9DB88B"/><text x="17" y="20.0" class="chip-t">ZMK / QMK</text></g></g>
 <g class="fadein" style="animation-delay:5.4s"><g transform="translate(64 540)"><text class="ct-l" y="0">Discord</text><text class="ct-v" x="62" y="0">doshlk</text><text class="ct-l" x="150" y="0">Telegram</text><text class="ct-v" x="222" y="0">@doshlk</text></g></g>
   </g>
